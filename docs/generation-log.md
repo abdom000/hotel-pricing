@@ -188,3 +188,22 @@ Commit `17ac311`, 2026-12-17
 | Line 18: `certifi` is removed | `constraints.txt` |
 | Lines 1 to 15: what the website already did is described | docs/08, docs/09, docs/10, docs/11, schema-draft |
 | Line 16: the correction of a wrong test needs no decision record | docs/12, ADR-014 |
+
+## Phase 12, part 1. The website is ready for Amvera
+
+Commit `32d2fcf`, 2026-12-17. This is the part that needs no account on Amvera.
+
+- **Asked for:** "نعم، جهّزه" (yes, prepare it), my answer to the question whether the agent should prepare the file for Amvera. Before it I had pushed the project to GitHub myself.
+- **Produced:** `amvera.yaml` with a test. The README now has every step, setting and command for publishing, for later changes and for a copy of the database. I do these steps myself. `make check PHASE=12` passed with 575 tests of the server and 246 in the three browser engines.
+- **Changed, rejected or rolled back:** nothing was rolled back, and no existing test was changed. Rejected: Amvera's setting `singleton`, which stops the old version before the new one starts. The documentation does not show how to write it, and the fourth line of the table says that nothing is lost without it.
+
+| Tried on this computer | Result |
+|---|---|
+| Step 1 of the README with the repository on GitHub | WORKED. The fresh copy has all 73 commits, and the website runs from it with the tools that were already installed |
+| The container for the kind of processor that most servers have (x86-64), with the limits of the plan | WORKED. It answers after 24 seconds, and a manager sees the calendar. This computer has another kind of processor |
+| Building the container with 500 MB of memory | WORKED. The screens needed up to 269 MB and the packages of the server up to 246 MB |
+| A second version that starts while the first one still runs, with the same database | The session and the prices stay, and the file is undamaged. One of 38 requests to the first version got "Something went wrong. Try again", because the setup command keeps the database busy while it compares the passwords |
+| The git commands, with an empty repository in place of Amvera | WORKED, also the way back to an earlier version |
+| A copy of the database, and the first real hotel without the invented data | WORKED in the container |
+
+- **Not done yet:** the steps of "Publish on Amvera" in the README, my own seasons and holidays, and the table "Status" in docs/12.
