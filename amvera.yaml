@@ -1,0 +1,10 @@
+# What Amvera has to know about the container (ADR-012). The rest is in the Dockerfile.
+meta:
+  environment: docker
+  toolchain:
+    name: docker
+run:
+  # The port of start.sh. Without this line Amvera would ask at port 80, where nobody answers.
+  containerPort: 8000
+  # Only this folder survives a new deployment. DATABASE_PATH has to name a file in it.
+  persistenceMount: /data

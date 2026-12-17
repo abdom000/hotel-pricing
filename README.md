@@ -130,6 +130,55 @@ It needs the file `.env`, and it has the same address as `make serve`, so stop t
 
 The container has its own database. The first start adds the small sample data, or the large one with `make container SIZE=large`. The database stays in Docker when the container stops, and `docker volume rm hotel-pricing-data` deletes it.
 
+## Publish on Amvera
+
+[Amvera](https://amvera.ru) builds the container from this project and runs it (ADR-012). `amvera.yaml` tells it the port, and the folder that survives every new version. You need an account there with money on its balance. The plan «Начальный» costs 290 RUB for 30 days, and a little of it is taken every hour.
+
+The steps follow the [documentation of Amvera](https://docs.amvera.ru) of 17 December 2026. They have not been tried with this project yet.
+
+**1. Create the project.** Sign in at https://cloud.amvera.ru and create a project of the kind «Приложение». Choose a region, the name `hotel-pricing` and the plan «Начальный», and press «Далее». At «Загрузка данных» press «Отмена», because the files come in step 5.
+
+**2. Get the public address.** In the project, open «Домены» and press «Добавить доменное имя». Choose HTTPS and «Бесплатный домен Амвера».
+
+**3. Write the settings.** Copy the example to a second file and fill it in as the table says. Git ignores this file too. Keep it, because Amvera does not show a secret again.
+
+```bash
+cp .env.example .env.amvera
+```
+
+| Setting | Value on Amvera | Kind |
+|---|---|---|
+| `DATABASE_PATH` | `/data/hotel.db` | Variable |
+| `PUBLIC_ADDRESS` | The address of step 2: with `https://`, in small letters, and without `/` at the end | Variable |
+| `SAMPLE_DATA` | `small` | Variable |
+| `PASSWORD_MANAGER_ONE`, `PASSWORD_MANAGER_TWO`, `PASSWORD_ADMINISTRATOR` | Three new passwords, not the ones in `.env`. `openssl rand -hex 16` prints a good one | Secret |
+
+**4. Give them to Amvera.** Open «Переменные» and add all six with «Добавить переменные или секрет». The names and the kinds have to be the ones in the table.
+
+**5. Send the project.** Open «Репозиторий» and copy the address for git. Write it in place of `ADDRESS`. Git then asks for the name and the password of your account on Amvera. The password stays invisible while you type it.
+
+```bash
+git remote add amvera ADDRESS
+git push amvera main:master
+```
+
+Amvera builds only the branch `master`, and on this computer the same branch is called `main`.
+
+**6. Wait until it runs.** The build usually takes 5 to 20 minutes, and then the project says «Приложение запущено». Open the public address with `/health` at the end. The answer is `{"status":"ok"}`. Now you can sign in with the emails of the table under "Sign in" and the passwords in `.env.amvera`. Here it works in Safari too.
+
+When the project shows an error, open «Лог приложения». The server names the setting that is missing or wrong. Correct it and restart the project.
+
+### The published website later
+
+| What | How |
+|---|---|
+| A newer version of the project | Commit it and run `git push amvera main:master`. The database stays. While the new version starts, the website can say "Something went wrong. Try again" for a few seconds |
+| Back to an earlier version | `git revert` takes back a commit with a new one. Publish this one like every newer version. It works as long as the tables of the database have not changed |
+| Another setting or password | Change it in `.env.amvera` and under «Переменные», and restart the project. The server reads its settings only when it starts |
+| A copy of the database | Open «Репозиторий», then the folder «Data», and download `hotel.db`. Do it before every newer version, and every week as soon as a real hotel uses the website. `sqlite3 hotel.db "PRAGMA integrity_check"` prints `ok` when the copy is complete. It contains hashes of the passwords, so do not send it to anyone |
+| No costs for a while | «Включить/Выключить» stops the project. It keeps its data, and after 30 days it loses its address |
+| The first real hotel | Delete the setting `SAMPLE_DATA`, then `hotel.db` in the folder «Data», and restart the project. This deletes everything that was entered. Version 1 cannot remove the invented events in another way, and they would change the real prices |
+
 ## Checks
 
 One command builds the project and checks everything. It needs about three minutes, and it fails if a single check fails.
@@ -169,6 +218,6 @@ make check PHASE=5
 | `data/` | The hotels, accounts, public holidays and seasons |
 | `tests/` | The tests. `tests/TRACEABILITY.md` names the tests of every requirement |
 | `AGENTS.md` | The rules for AI agents in this project |
-| `Dockerfile`, `start.sh` | The container, and what it does at every start |
+| `Dockerfile`, `start.sh`, `amvera.yaml` | The container, what it does at every start, and what Amvera has to know about it |
 | `Makefile` | All commands. `make` alone prints the list. It also sets `PYTHONPATH` and `PLAYWRIGHT_BROWSERS_PATH`, so they do not belong in `.env` |
 | The other files | The settings of the tools: versions of the packages, style, types and tests |
