@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>4. What happens when a manager opens the calendar</title>
+<desc>The browser signs in, asks for the room types and asks for the calendar. The server reads the database at every step and returns 365 days.</desc>
+<defs><marker id="dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#191919"/></marker><marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="78" font-size="42" font-weight="700" fill="#191919">4. What happens when a manager opens the calendar</text>
+<text x="60" y="118" font-size="24" fill="#595959">The server asks &quot;who are you?&quot; again at every step, and it answers only for the manager&#x27;s own hotel.</text>
+<text x="1540" y="868" font-size="17" fill="#595959" text-anchor="end">Source: docs/11, OP-1, OP-3 and OP-5; docs/10, &quot;Rules&quot;</text>
+<rect x="60" y="222" width="1480" height="216" rx="14" fill="#f4f5f7"/>
+<text x="82" y="260" font-size="22" fill="#191919" font-weight="700">Sign in</text>
+<text x="82" y="286" font-size="19" fill="#595959">once</text>
+<rect x="60" y="448" width="1480" height="150" rx="14" fill="#f4f5f7"/>
+<text x="82" y="486" font-size="22" fill="#191919" font-weight="700">Choose</text>
+<text x="82" y="512" font-size="19" fill="#595959">a room type</text>
+<rect x="60" y="608" width="1480" height="212" rx="14" fill="#f4f5f7"/>
+<text x="82" y="646" font-size="22" fill="#191919" font-weight="700">See</text>
+<text x="82" y="672" font-size="19" fill="#595959">the year</text>
+<path d="M330 205 V 820" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="3 6"/>
+<rect x="220" y="150" width="220" height="54" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="330" y="186" font-size="24" fill="#191919" font-weight="700" text-anchor="middle">Browser</text>
+<path d="M830 205 V 820" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="3 6"/>
+<rect x="720" y="150" width="220" height="54" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="830" y="186" font-size="24" fill="#191919" font-weight="700" text-anchor="middle">Server</text>
+<path d="M1330 205 V 706" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="3 6"/>
+<rect x="1220" y="150" width="220" height="54" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="1330" y="186" font-size="24" fill="#191919" font-weight="700" text-anchor="middle">Database</text>
+<path d="M336 264 L824 264" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="254" font-size="20" fill="#191919" text-anchor="middle">email and password</text>
+<path d="M836 300 L1324 300" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="1080" y="290" font-size="20" fill="#191919" text-anchor="middle">which account has this email?</text>
+<rect x="650" y="316" width="360" height="34" rx="8" fill="#ffffff" stroke="#1757ac" stroke-width="2"/>
+<text x="830" y="340" font-size="19" fill="#191919" text-anchor="middle">compares the password with its hash</text>
+<path d="M836 386 L1324 386" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="1080" y="376" font-size="20" fill="#191919" text-anchor="middle">a new session, for 12 hours</text>
+<path d="M824 421 L336 421" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="411" font-size="20" fill="#191919" text-anchor="middle">the key of the session, in a cookie</text>
+<path d="M336 490 L824 490" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="480" font-size="20" fill="#191919" text-anchor="middle">which room types are there?</text>
+<path d="M836 526 L1324 526" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="1080" y="516" font-size="20" fill="#191919" text-anchor="middle">whose session is this? which hotel?</text>
+<path d="M824 577 L336 577" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="567" font-size="20" fill="#191919" text-anchor="middle">only the room types of this hotel</text>
+<path d="M336 650 L824 650" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="640" font-size="20" fill="#191919" text-anchor="middle">the calendar of one room type</text>
+<path d="M836 692 L1324 692" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="1080" y="682" font-size="20" fill="#191919" text-anchor="middle">session, seasons, holidays and events</text>
+<rect x="660" y="715" width="340" height="34" rx="8" fill="#ffffff" stroke="#1757ac" stroke-width="2"/>
+<text x="830" y="739" font-size="19" fill="#191919" text-anchor="middle">calculates 365 levels and prices</text>
+<path d="M824 788 L336 788" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<text x="580" y="778" font-size="20" fill="#191919" text-anchor="middle">365 days: date, level and price</text>
+<text x="1125" y="755" font-size="19" fill="#191919">Without a session: &quot;Sign in first&quot;.</text>
+<text x="1125" y="783" font-size="19" fill="#191919">Another hotel&#x27;s room type: &quot;Not found&quot;.</text>
+</svg>

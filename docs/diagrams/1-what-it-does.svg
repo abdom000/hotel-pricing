@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>1. What the website does</title>
+<desc>Seven steps from the announcement of an event to the decision of the manager. Built are the calculation, the loaded seasons and holidays, the sign-in and the calendar.</desc>
+<defs><marker id="dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#191919"/></marker><marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="78" font-size="42" font-weight="700" fill="#191919">1. What the website does</text>
+<text x="60" y="118" font-size="24" fill="#595959">It turns events, public holidays and seasons into a price for every day. The manager always decides.</text>
+<text x="1540" y="868" font-size="17" fill="#595959" text-anchor="end">Source: docs/03, S1, S2 and S5; docs/12, &quot;Not in this slice&quot;</text>
+<rect x="60" y="150" width="1480" height="205" rx="14" fill="#f4f5f7"/>
+<text x="80" y="184" font-size="21" fill="#595959" font-weight="700">Administrator</text>
+<rect x="60" y="370" width="1480" height="225" rx="14" fill="#f4f5f7"/>
+<text x="80" y="404" font-size="21" fill="#595959" font-weight="700">Website</text>
+<rect x="60" y="610" width="1480" height="205" rx="14" fill="#f4f5f7"/>
+<text x="80" y="644" font-size="21" fill="#595959" font-weight="700">Manager</text>
+<rect x="90" y="214" width="240" height="124" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="110" y="250" font-size="23" fill="#191919" font-weight="700">Pastes the text</text>
+<text x="110" y="280" font-size="19" fill="#595959">of an announcement</text>
+<text x="110" y="305.65" font-size="19" fill="#595959">about an event in Kazan</text>
+<circle cx="90" cy="214" r="17" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5"/>
+<text x="90" y="221" font-size="20" fill="#595959" font-weight="700" text-anchor="middle">1</text>
+<rect x="385" y="428" width="240" height="145" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="405" y="464" font-size="23" fill="#191919" font-weight="700">AI reads the text</text>
+<text x="405" y="494" font-size="19" fill="#595959">YandexGPT returns the</text>
+<text x="405" y="519.65" font-size="19" fill="#595959">name, the dates and</text>
+<text x="405" y="545.3" font-size="19" fill="#595959">the place</text>
+<circle cx="385" cy="428" r="17" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5"/>
+<text x="385" y="435" font-size="20" fill="#595959" font-weight="700" text-anchor="middle">2</text>
+<rect x="680" y="214" width="240" height="124" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="700" y="250" font-size="23" fill="#191919" font-weight="700">Checks the event</text>
+<text x="700" y="280" font-size="19" fill="#595959">and sets its impact:</text>
+<text x="700" y="305.65" font-size="19" fill="#595959">small, medium or large</text>
+<circle cx="680" cy="214" r="17" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5"/>
+<text x="680" y="221" font-size="20" fill="#595959" font-weight="700" text-anchor="middle">3</text>
+<rect x="680" y="428" width="240" height="145" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="700" y="464" font-size="23" fill="#191919" font-weight="700">Seasons, holidays</text>
+<text x="700" y="494" font-size="19" fill="#191919">are loaded from files</text>
+<text x="700" y="519.65" font-size="19" fill="#191919">with one command</text>
+<rect x="975" y="428" width="240" height="145" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="995" y="464" font-size="23" fill="#191919" font-weight="700">Calculates</text>
+<text x="995" y="494" font-size="19" fill="#191919">points, level and price</text>
+<text x="995" y="519.65" font-size="19" fill="#191919">for every day and</text>
+<text x="995" y="545.3" font-size="19" fill="#191919">every room type</text>
+<circle cx="975" cy="428" r="17" fill="#1757ac" stroke="#1757ac" stroke-width="2.5"/>
+<text x="975" y="435" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="975" y="665" width="240" height="128" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="995" y="701" font-size="23" fill="#191919" font-weight="700">Sees the calendar</text>
+<text x="995" y="731" font-size="19" fill="#191919">365 days, each with</text>
+<text x="995" y="756.65" font-size="19" fill="#191919">a level and a price</text>
+<circle cx="975" cy="665" r="17" fill="#1757ac" stroke="#1757ac" stroke-width="2.5"/>
+<text x="975" y="672" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<rect x="1270" y="428" width="240" height="145" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="1290" y="464" font-size="23" fill="#191919" font-weight="700">Tells the manager</text>
+<text x="1290" y="494" font-size="19" fill="#595959">when a new event</text>
+<text x="1290" y="519.65" font-size="19" fill="#595959">changes the prices</text>
+<circle cx="1270" cy="428" r="17" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5"/>
+<text x="1270" y="435" font-size="20" fill="#595959" font-weight="700" text-anchor="middle">6</text>
+<rect x="1270" y="665" width="240" height="128" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="1290" y="701" font-size="23" fill="#191919" font-weight="700">Decides</text>
+<text x="1290" y="731" font-size="19" fill="#595959">accepts, changes or</text>
+<text x="1290" y="756.65" font-size="19" fill="#595959">rejects the price</text>
+<circle cx="1270" cy="665" r="17" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5"/>
+<text x="1270" y="672" font-size="20" fill="#595959" font-weight="700" text-anchor="middle">7</text>
+<path d="M330 269 L505 269 L505 426" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M625 500 L652 500 L652 269 L677 269" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M920 269 L947 269 L947 470 L972 470" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M920 535 L972 535" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<path d="M1095 573 L1095 662" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<path d="M1215 500 L1267 500" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M1390 573 L1390 662" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M1215 729 L1267 729" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<text x="983" y="246" font-size="21" fill="#191919">The dashed parts are the next work. Until then,</text>
+<text x="983" y="276" font-size="21" fill="#191919">invented events take the place of steps 1 to 3.</text>
+<rect x="60" y="852" width="34" height="20" rx="5" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="106" y="868" font-size="18" fill="#595959">Built and tested</text>
+<rect x="280" y="852" width="34" height="20" rx="5" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="326" y="868" font-size="18" fill="#595959">Not built yet</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>2. From a day to a price</title>
+<desc>The points of the season, the holidays and the events are added. The sum gives a level, and the level changes the base price. Four example days show points of 0, 30, 60 and 100.</desc>
+<defs><marker id="dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#191919"/></marker><marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="78" font-size="42" font-weight="700" fill="#191919">2. From a day to a price</text>
+<text x="60" y="118" font-size="24" fill="#595959">Fixed rules calculate every price. The AI never chooses one, so the same data always gives the same price.</text>
+<text x="1540" y="868" font-size="17" fill="#595959" text-anchor="end">Source: docs/06, &quot;Demand score&quot; and &quot;Recommended price&quot;. The four days use invented data</text>
+<rect x="60" y="150" width="560" height="245" rx="14" fill="#f4f5f7"/>
+<text x="84" y="190" font-size="24" fill="#191919" font-weight="700">Add the points of the day</text>
+<text x="358" y="310" font-size="18" fill="#595959" text-anchor="middle">small</text>
+<text x="458" y="310" font-size="18" fill="#595959" text-anchor="middle">medium</text>
+<text x="558" y="310" font-size="18" fill="#595959" text-anchor="middle">large</text>
+<text x="358" y="228" font-size="18" fill="#595959" text-anchor="middle">low</text>
+<text x="458" y="228" font-size="18" fill="#595959" text-anchor="middle">normal</text>
+<text x="558" y="228" font-size="18" fill="#595959" text-anchor="middle">high</text>
+<text x="84" y="257" font-size="21" fill="#191919">Season</text>
+<text x="84" y="339" font-size="21" fill="#191919">Each holiday or event</text>
+<text x="358" y="257" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">0</text>
+<text x="358" y="339" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">15</text>
+<text x="458" y="257" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">15</text>
+<text x="458" y="339" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">35</text>
+<text x="558" y="257" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">30</text>
+<text x="558" y="339" font-size="25" fill="#191919" font-weight="700" text-anchor="middle">60</text>
+<text x="84" y="375" font-size="18" fill="#595959">At most 100 points for one day</text>
+<path d="M626 268 L674 268" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="680" y="150" width="350" height="245" rx="14" fill="#f4f5f7"/>
+<text x="704" y="190" font-size="24" fill="#191919" font-weight="700">Find the level</text>
+<path d="M1036 268 L1084 268" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<rect x="1090" y="150" width="450" height="245" rx="14" fill="#f4f5f7"/>
+<text x="1114" y="190" font-size="24" fill="#191919" font-weight="700">Change the base price</text>
+<rect x="704" y="208" width="112" height="38" rx="8" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="760" y="234" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Low</text>
+<text x="840" y="235" font-size="22" fill="#191919">0 to 29</text>
+<rect x="1114" y="208" width="112" height="38" rx="8" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1170" y="234" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Low</text>
+<text x="1250" y="235" font-size="22" fill="#191919" font-weight="700">no change</text>
+<rect x="704" y="256" width="112" height="38" rx="8" fill="#84b9f3" stroke="#84b9f3" stroke-width="2"/>
+<text x="760" y="282" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Medium</text>
+<text x="840" y="283" font-size="22" fill="#191919">30 to 59</text>
+<rect x="1114" y="256" width="112" height="38" rx="8" fill="#84b9f3" stroke="#84b9f3" stroke-width="2"/>
+<text x="1170" y="282" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Medium</text>
+<text x="1250" y="283" font-size="22" fill="#191919" font-weight="700">+ 17 %</text>
+<rect x="704" y="304" width="112" height="38" rx="8" fill="#1757ac" stroke="#1757ac" stroke-width="2"/>
+<text x="760" y="330" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">High</text>
+<text x="840" y="331" font-size="22" fill="#191919">60 to 100</text>
+<rect x="1114" y="304" width="112" height="38" rx="8" fill="#1757ac" stroke="#1757ac" stroke-width="2"/>
+<text x="1170" y="330" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">High</text>
+<text x="1250" y="331" font-size="22" fill="#191919" font-weight="700">+ 33 %</text>
+<text x="1114" y="375" font-size="18" fill="#595959">Rounded to 100 RUB, never above the maximum</text>
+<text x="60" y="444" font-size="24" fill="#191919" font-weight="700">Four days for a room with a base price of 3,000 RUB</text>
+<rect x="1080" y="424" width="20" height="20" rx="4" fill="#00b894"/>
+<text x="1110" y="441" font-size="19" fill="#595959">Season</text>
+<rect x="1200" y="424" width="20" height="20" rx="4" fill="#f47230"/>
+<text x="1230" y="441" font-size="19" fill="#595959">Holiday</text>
+<rect x="1325" y="424" width="20" height="20" rx="4" fill="#6a4ce2"/>
+<text x="1355" y="441" font-size="19" fill="#595959">Event</text>
+<path d="M380 488 V 800" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="380" y="478" font-size="18" fill="#595959" text-anchor="middle">0</text>
+<path d="M596 488 V 800" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="596" y="478" font-size="18" fill="#595959" text-anchor="middle">30: Medium</text>
+<path d="M812 488 V 800" stroke="#8a8a8a" stroke-width="1.5"/>
+<text x="812" y="478" font-size="18" fill="#595959" text-anchor="middle">60: High</text>
+<path d="M1100 488 V 800" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1100" y="478" font-size="18" fill="#595959" text-anchor="middle">100</text>
+<text x="60" y="525" font-size="22" fill="#191919" font-weight="700">15 January 2027</text>
+<text x="60" y="550" font-size="18" fill="#595959">low season, nothing special</text>
+<text x="394" y="535" font-size="18" fill="#595959">0 points</text>
+<rect x="1150" y="508" width="112" height="38" rx="8" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1206" y="534" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Low</text>
+<text x="1430" y="536" font-size="26" fill="#191919" font-weight="700" text-anchor="end">3,000 RUB</text>
+<text x="60" y="602" font-size="22" fill="#191919" font-weight="700">1 July 2027</text>
+<text x="60" y="627" font-size="18" fill="#595959">high season</text>
+<rect x="381" y="583" width="213" height="44" rx="4" fill="#00b894"/>
+<text x="488" y="612" font-size="18" fill="#191919" text-anchor="middle">High season 30</text>
+<rect x="1150" y="585" width="112" height="38" rx="8" fill="#84b9f3" stroke="#84b9f3" stroke-width="2"/>
+<text x="1206" y="611" font-size="20" fill="#191919" font-weight="700" text-anchor="middle">Medium</text>
+<text x="1430" y="613" font-size="26" fill="#191919" font-weight="700" text-anchor="end">3,500 RUB</text>
+<text x="60" y="679" font-size="22" fill="#191919" font-weight="700">28 February 2027</text>
+<text x="60" y="704" font-size="18" fill="#595959">street food festival</text>
+<rect x="381" y="660" width="429" height="44" rx="4" fill="#6a4ce2"/>
+<text x="596" y="689" font-size="18" fill="#ffffff" text-anchor="middle">Large event in the low season 60</text>
+<rect x="1150" y="662" width="112" height="38" rx="8" fill="#1757ac" stroke="#1757ac" stroke-width="2"/>
+<text x="1206" y="688" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">High</text>
+<text x="1430" y="690" font-size="26" fill="#191919" font-weight="700" text-anchor="end">4,000 RUB</text>
+<text x="60" y="756" font-size="22" fill="#191919" font-weight="700">1 January 2027</text>
+<text x="60" y="781" font-size="18" fill="#595959">all three together</text>
+<rect x="381" y="737" width="213" height="44" rx="4" fill="#00b894"/>
+<text x="488" y="766" font-size="18" fill="#191919" text-anchor="middle">High season 30</text>
+<rect x="597" y="737" width="249" height="44" rx="4" fill="#f47230"/>
+<text x="722" y="766" font-size="18" fill="#191919" text-anchor="middle">New Year holiday 35</text>
+<rect x="849" y="737" width="249" height="44" rx="4" fill="#6a4ce2"/>
+<text x="974" y="766" font-size="18" fill="#ffffff" text-anchor="middle">Conference 35</text>
+<rect x="1150" y="739" width="112" height="38" rx="8" fill="#1757ac" stroke="#1757ac" stroke-width="2"/>
+<text x="1206" y="765" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">High</text>
+<text x="1430" y="767" font-size="26" fill="#191919" font-weight="700" text-anchor="end">4,000 RUB</text>
+<text x="60" y="832" font-size="19" fill="#191919">With a maximum: the family suite costs 6,000 RUB and at most 7,500 RUB. On a High day the rule gives 8,000 RUB, so the website recommends 7,500 RUB.</text>
+</svg>

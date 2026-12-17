@@ -2,7 +2,7 @@
 
 A website that recommends room prices to hotels in Kazan. It looks at events, public holidays and seasons, and the manager of the hotel always keeps the final decision.
 
-What it must do is written in [docs/](docs/01-problem-and-user.md). The first part is built: a manager signs in and sees the demand level and the recommended price of the next 365 days. The next parts are in [docs/12-generation-plan.md](docs/12-generation-plan.md).
+What it must do is written in [docs/](docs/01-problem-and-user.md), and six pictures in [docs/diagrams.md](docs/diagrams.md) show it. The first part is built: a manager signs in and sees the demand level and the recommended price of the next 365 days. The next parts are in [docs/12-generation-plan.md](docs/12-generation-plan.md).
 
 The website has no public address yet. That is phase 12 of [the plan](plans/price-calendar.md).
 
@@ -210,6 +210,7 @@ make check PHASE=5
 | Folder or file | Contains |
 |---|---|
 | `docs/` | The specification, from 01 to 12, and the decisions in `docs/adr/` |
+| `docs/diagrams.md` | Six pictures: what the website does, how a price is made, the parts, the sign-in and the calendar, the database, and the way of work |
 | `docs/validation-report.md`, `docs/audit-report.md` | What two independent checks of the website have found |
 | `docs/generation-log.md` | How every part was made and corrected |
 | `plans/` | The plan of the first part, phase by phase |

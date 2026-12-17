@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>5. The tables of the database</title>
+<desc>Ten tables with eight relations. Three of them, decisions, notifications and notification_dates, already exist and will be used by the next parts.</desc>
+<defs><marker id="dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#191919"/></marker><marker id="grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="78" font-size="42" font-weight="700" fill="#191919">5. The tables of the database</text>
+<text x="60" y="118" font-size="24" fill="#595959">Every arrow points to a row that has to exist first. The database itself refuses wrong values, such as 30 February.</text>
+<text x="1540" y="868" font-size="17" fill="#595959" text-anchor="end">Source: docs/schema-draft.md. Only the most important columns are shown</text>
+<rect x="60" y="150" width="300" height="152" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="78" y="184" font-size="23" fill="#191919" font-weight="700">sessions</text>
+<text x="78" y="214" font-size="19" fill="#191919">user</text>
+<text x="78" y="239" font-size="19" fill="#191919">hash of the key</text>
+<text x="78" y="264" font-size="19" fill="#191919">end</text>
+<rect x="453" y="150" width="300" height="152" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="471" y="184" font-size="23" fill="#191919" font-weight="700">users</text>
+<text x="471" y="214" font-size="19" fill="#191919">email, role</text>
+<text x="471" y="239" font-size="19" fill="#191919">hash of the password</text>
+<text x="471" y="264" font-size="19" fill="#191919">hotel</text>
+<rect x="847" y="150" width="300" height="152" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="865" y="184" font-size="23" fill="#191919" font-weight="700">hotels</text>
+<text x="865" y="214" font-size="19" fill="#191919">name</text>
+<rect x="1240" y="150" width="300" height="152" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="1258" y="184" font-size="23" fill="#191919" font-weight="700">room_types</text>
+<text x="1258" y="214" font-size="19" fill="#191919">hotel, name</text>
+<text x="1258" y="239" font-size="19" fill="#191919">base price</text>
+<text x="1258" y="264" font-size="19" fill="#191919">maximum price</text>
+<rect x="60" y="385" width="300" height="178" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="78" y="419" font-size="23" fill="#191919" font-weight="700">events</text>
+<text x="78" y="449" font-size="19" fill="#191919">text of the announcement</text>
+<text x="78" y="474" font-size="19" fill="#191919">name, city, venue</text>
+<text x="78" y="499" font-size="19" fill="#191919">first and last day</text>
+<text x="78" y="524" font-size="19" fill="#191919">impact and status</text>
+<rect x="453" y="385" width="300" height="178" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="471" y="419" font-size="23" fill="#191919" font-weight="700">notifications</text>
+<text x="471" y="449" font-size="19" fill="#595959">user and event</text>
+<text x="471" y="474" font-size="19" fill="#595959">added or cancelled</text>
+<text x="471" y="499" font-size="19" fill="#595959">read or unread</text>
+<rect x="1240" y="385" width="300" height="178" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="1258" y="419" font-size="23" fill="#191919" font-weight="700">decisions</text>
+<text x="1258" y="449" font-size="19" fill="#595959">room type and day</text>
+<text x="1258" y="474" font-size="19" fill="#595959">accepted, modified, rejected</text>
+<text x="1258" y="499" font-size="19" fill="#595959">final price</text>
+<text x="1258" y="524" font-size="19" fill="#595959">who decided</text>
+<rect x="453" y="645" width="300" height="130" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="471" y="679" font-size="23" fill="#191919" font-weight="700">notification_dates</text>
+<text x="471" y="709" font-size="19" fill="#595959">notification</text>
+<text x="471" y="734" font-size="19" fill="#595959">day</text>
+<rect x="847" y="645" width="300" height="155" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="865" y="679" font-size="23" fill="#191919" font-weight="700">holidays</text>
+<text x="865" y="709" font-size="19" fill="#191919">day</text>
+<text x="865" y="734" font-size="19" fill="#191919">name</text>
+<text x="865" y="759" font-size="19" fill="#191919">impact: small to large</text>
+<rect x="1240" y="645" width="300" height="155" rx="12" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="1258" y="679" font-size="23" fill="#191919" font-weight="700">seasons</text>
+<text x="1258" y="709" font-size="19" fill="#191919">first and last day</text>
+<text x="1258" y="734" font-size="19" fill="#191919">name</text>
+<text x="1258" y="759" font-size="19" fill="#191919">level: low to high</text>
+<path d="M360 226 L450 226" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<path d="M753 226 L844 226" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<path d="M1240 226 L1150 226" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#dark)"/>
+<path d="M563 385 L563 305" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M453 474 L363 474" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M603 645 L603 566" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M1390 385 L1390 305" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<path d="M1240 440 L907 440 L907 344 L673 344 L673 305" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#grey)"/>
+<text x="60" y="672" font-size="20" fill="#191919">The recommended price has no table.</text>
+<text x="60" y="700" font-size="20" fill="#191919">It is calculated every time, so it</text>
+<text x="60" y="728" font-size="20" fill="#191919">can never be out of date.</text>
+<rect x="60" y="852" width="34" height="20" rx="5" fill="#eaf2fc" stroke="#1757ac" stroke-width="2.5"/>
+<text x="106" y="868" font-size="18" fill="#595959">Used now</text>
+<rect x="208" y="852" width="34" height="20" rx="5" fill="#ffffff" stroke="#8a8a8a" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="254" y="868" font-size="18" fill="#595959">Exists already, used by the next parts</text>
+</svg>

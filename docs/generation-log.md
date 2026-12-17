@@ -207,3 +207,11 @@ Commit `32d2fcf`, 2026-12-17. This is the part that needs no account on Amvera.
 | A copy of the database, and the first real hotel without the invented data | WORKED in the container |
 
 - **Not done yet:** the steps of "Publish on Amvera" in the README, my own seasons and holidays, and the table "Status" in docs/12.
+
+## Pictures of the project
+
+2026-12-17.
+
+- **Asked for:** a file with diagrams, because I want to understand the project, try the website myself and prepare a presentation before anything is published.
+- **Produced:** [diagrams.md](diagrams.md) with six pictures. Every picture names the documents that it shows. The prices of the four example days were compared with the running website.
+- **Changed, rejected or rolled back:** no code and no test was changed. The first version of picture 3 showed the database inside the container. That was wrong, because a new version would then delete it (docs/11, "The container").
