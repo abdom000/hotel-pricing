@@ -4,11 +4,23 @@
 
 The first slice is being built, one phase at a time. The ticked boxes in [plans/price-calendar.md](../plans/price-calendar.md) show how far it is. After each slice, list here the requirements that are true of the running application.
 
-| Requirements | True of the running application |
+| Requirements | Status |
 |---|---|
-| FR-1 to FR-16 | no |
-| NFR-1 to NFR-7 | no |
-
+| FR-1 | yes |
+| FR-2 | partial |
+| FR-3 to FR-7 | no |
+| FR-8 to FR-10 | yes |
+| FR-11 | no |
+| FR-12 | yes |
+| FR-13 to FR-15 | no |
+| FR-16 | yes |
+| NFR-1 | yes |
+| NFR-2 | partial |
+| NFR-3 | yes |
+| NFR-4 | no |
+| NFR-5 | yes |
+| NFR-6 | partial |
+| NFR-7 | partial |
 ## Order of work
 
 1. Decide what version 1 is (Lesson 3). Done: ADR-001 to ADR-008.
