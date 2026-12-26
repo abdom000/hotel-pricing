@@ -6,9 +6,22 @@ Answered questions are in [adr/](adr/): ADR-001 to ADR-013, accepted on 2026-12-
 
 | Question | Needed for | Until then |
 |---|---|---|
-| Which months are low, normal and high season for hotels in Kazan? | Phase 12 of the [price calendar](../plans/price-calendar.md) | The files in `data/` contain example values |
-| How strongly does each public holiday change the demand in Kazan: small, medium or large? | The same | The same |
+| How strongly does each public holiday change the demand in Kazan: small, medium or large? | Phase 12 of the [price calendar](../plans/price-calendar.md) | The files in `data/` contain example values |
 | Which holidays of Tatarstan belong in the file, and on which days? The days of Uraza Bayram and Kurban Bayram are [set again every year](https://www.evening-kazan.ru/obshhestvo/news/minnihanov-utverdil-daty-prazdnovaniya-uraza-bayrama-i-kurban-bayrama-v-2026-godu) | The same | `data/holidays.csv` contains only the holidays of the whole country ([Labour Code, article 112](https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/)) |
+
+## Decisions made for the MVP
+
+### Seasonal demand in Kazan
+
+The seasonal levels in `data/seasons.csv` are modeling assumptions for the MVP, not measured hotel occupancy data.
+
+- Summer: high
+- New Year: high
+- Winter: low
+- Late autumn: low
+- Spring and autumn: normal
+
+These levels represent a general seasonal demand pattern. They should be reviewed when real hotel data becomes available.
 
 ## Waiting for other people
 
