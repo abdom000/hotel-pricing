@@ -6,8 +6,7 @@ Answered questions are in [adr/](adr/): ADR-001 to ADR-013, accepted on 2026-12-
 
 | Question | Needed for | Until then |
 |---|---|---|
-| How strongly does each public holiday change the demand in Kazan: small, medium or large? | Phase 12 of the [price calendar](../plans/price-calendar.md) | The files in `data/` contain example values |
-| Which holidays of Tatarstan belong in the file, and on which days? The days of Uraza Bayram and Kurban Bayram are [set again every year](https://www.evening-kazan.ru/obshhestvo/news/minnihanov-utverdil-daty-prazdnovaniya-uraza-bayrama-i-kurban-bayrama-v-2026-godu) | The same | `data/holidays.csv` contains only the holidays of the whole country ([Labour Code, article 112](https://legalacts.ru/kodeks/TK-RF/chast-iii/razdel-v/glava-18/statja-112/)) |
+| Which holidays of Tatarstan belong in the file, and on which days? The days of Uraza Bayram and Kurban Bayram are [set again every year](https://www.evening-kazan.ru/obshhestvo/news/minnihanov-utverdil-daty-prazdnovaniya-uraza-bayrama-i-kurban-bayrama-v-2026-godu) | Phase 12 of the [price calendar](../plans/price-calendar.md) | `data/holidays.csv` contains the current holiday dates; future dates need confirmation |
 
 ## Decisions made for the MVP
 
@@ -22,6 +21,16 @@ The seasonal levels in `data/seasons.csv` are modeling assumptions for the MVP, 
 - Spring and autumn: normal
 
 These levels represent a general seasonal demand pattern. They should be reviewed when real hotel data becomes available.
+
+### Holiday demand impact in Kazan
+
+The impact levels in `data/holidays.csv` are modeling assumptions for the MVP, not measured hotel demand data.
+
+- Small: holidays expected to have a limited demand impact.
+- Medium: holidays expected to have a moderate demand impact.
+- Large: reserved for holidays expected to have a strong demand impact.
+
+The current holiday impact levels are accepted as initial assumptions. They should be reviewed when real hotel data becomes available.
 
 ## Waiting for other people
 
