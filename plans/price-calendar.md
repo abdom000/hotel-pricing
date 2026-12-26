@@ -163,9 +163,10 @@ This phase comes after the check and the audit of Lessons 8 and 9.
 - [x] `amvera.yaml` names the port and the folder `/data` (ADR-012). The database file is in `/data`, and SQLite keeps its usual journal mode, because Amvera advises against WAL there
 - [ ] The passwords are long and random, contain only letters and digits, and are stored as secrets in Amvera
 - [ ] The files in `data/` contain my seasons and holidays, not example values, at least until the end of January 2028
-- [ ] A copy of the database can be downloaded and opened on this computer. `README.md` says how and when to do it (ADR-007)
+- [x] A database backup was created, opened and checked successfully on this computer. A separate restore test also passed (`PRAGMA quick_check`: `ok`, 11 tables).
+- [x] `README.md` explains how and when to create and restore a database backup (ADR-007)
 - [x] `README.md` says what to do before the first real hotel: switch `SAMPLE_DATA` off and delete the database file. Version 1 cannot remove the invented events, and they would change real prices
-- [ ] docs/12, "Status", lists what is true of the running application
+- [x] docs/12, "Status", lists what is true of the running application
 
 **Proof:** open the public address on a phone and sign in. In Amvera, start a new build and wait until the log shows the new start with the setup command. Reload the page: the manager is still signed in. Only the session can show that the file survived, because the start would create everything else again.
 

@@ -99,6 +99,40 @@ Stop the server before you change something, and start it again with `make serve
 | An empty database | Delete `hotel.db` and begin again with step 4 |
 | Another version of a Python package | Change it in `requirements.txt` and run `make versions`. It writes all exact versions into `constraints.txt` |
 
+## Database backup and restore
+
+The database contains hotel data and account information. Never commit it to Git or share it with anyone.
+
+### Create a backup
+
+Stop the server first. From the project folder, run:
+
+```bash
+.venv/bin/python -c 'import sqlite3, pathlib, datetime; src=sqlite3.connect("file:hotel.db?mode=ro", uri=True); p=pathlib.Path("../hotel-pricing-backup-" + datetime.datetime.now().strftime("%Y%m%d-%H%M%S") + ".db"); dst=sqlite3.connect(p); src.backup(dst); dst.close(); src.close(); print("Backup created:", p.resolve())'
+```
+
+Check the backup:
+
+```bash
+sqlite3 ../hotel-pricing-backup-YYYYMMDD-HHMMSS.db "PRAGMA quick_check"
+```
+
+Replace the filename with the actual backup name. The result must be `ok`.
+
+### Restore a backup
+
+Stop the server first. Keep a separate copy of the current database before replacing it.
+
+Replace `YYYYMMDD-HHMMSS` with the backup's actual timestamp:
+
+```bash
+.venv/bin/python -c 'import sqlite3; src=sqlite3.connect("file:../hotel-pricing-backup-YYYYMMDD-HHMMSS.db?mode=ro", uri=True); dst=sqlite3.connect("hotel.db"); src.backup(dst); dst.close(); src.close(); check=sqlite3.connect("file:hotel.db?mode=ro", uri=True); print("Restore check:", check.execute("PRAGMA quick_check").fetchone()[0]); check.close()'
+```
+
+The restore check must print `ok`.
+
+Keep backup files outside the project repository and protect them as private data.
+
 ## Does the website work?
 
 This asks the running server from another terminal. The answer is `{"status":"ok"}`, but only when the server can read the database:
@@ -109,7 +143,7 @@ curl http://localhost:8000/health
 
 The server writes one line for every request (NFR-6), for example after a sign-in and after a wrong password:
 
-```
+```json
 {"operation": "sign_in", "role": "manager", "result": "ok", "duration_ms": 55.2, "request_id": "7ef4a493ade4"}
 {"operation": "sign_in", "role": "none", "result": "wrong_credentials", "duration_ms": 37.6, "request_id": "1e33025bde1b"}
 ```
