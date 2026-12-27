@@ -156,29 +156,29 @@ The page is almost empty in this phase. It asks OP-17 who is signed in and shows
 
 **Needs me:** Docker running on this computer.
 
-## Phase 12. The website is published
+## Phase 12. Local deployment preparation
 
-This phase comes after the check and the audit of Lessons 8 and 9.
+This phase prepares the application for deployment. Publishing it on Amvera is postponed and is not part of the current work.
 
-- [x] `amvera.yaml` names the port and the folder `/data` (ADR-012). The database file is in `/data`, and SQLite keeps its usual journal mode, because Amvera advises against WAL there
-- [ ] The passwords are long and random, contain only letters and digits, and are stored as secrets in Amvera
-- [ ] The files in `data/` contain my seasons and holidays, not example values, at least until the end of January 2028
-- [x] A database backup was created, opened and checked successfully on this computer. A separate restore test also passed (`PRAGMA quick_check`: `ok`, 11 tables).
-- [x] `README.md` explains how and when to create and restore a database backup (ADR-007)
-- [x] `README.md` says what to do before the first real hotel: switch `SAMPLE_DATA` off and delete the database file. Version 1 cannot remove the invented events, and they would change real prices
-- [x] docs/12, "Status", lists what is true of the running application
+- [x] `amvera.yaml` names the port and the folder `/data` (ADR-012).
+- [ ] Amvera passwords and secrets are postponed until an Amvera account is created.
+- [x] `data/seasons.csv` contains the agreed Kazan seasonal levels as MVP modeling assumptions, not measured hotel occupancy data.
+- [x] Holiday impact levels in `data/holidays.csv` are documented as initial MVP modeling assumptions, not measured hotel demand data.
+- [ ] Regional and Islamic holiday dates, especially future dates in 2028, still need confirmation.
+- [x] A database backup was created and checked. A separate restore test passed (`PRAGMA quick_check`: `ok`, 11 tables).
+- [x] `README.md` explains how and when to create and restore a database backup (ADR-007).
+- [x] `README.md` explains what to do before the first real hotel.
+- [x] docs/12, "Status", lists what is true of the running application.
 
-**Proof:** open the public address on a phone and sign in. In Amvera, start a new build and wait until the log shows the new start with the setup command. Reload the page: the manager is still signed in. Only the session can show that the file survived, because the start would create everything else again.
+**Proof:** Local configuration, database backup and restore, and documentation were checked on this computer. Public deployment and sign-in have not been tested.
 
-**Covers:** FR-1, NFR-2, NFR-3, NFR-7
-
-**Needs me:** the Amvera account, the payment, the secret values, the seasons of Kazan with their levels, and the impact of each public holiday.
+**Postponed:** Amvera account, payment, secrets, publishing, and public deployment verification.
 
 ## Risks
 
 | Risk | What the plan does |
 |---|---|
-| The deadline is the end of December 2026, and this slice is not all of version 1 | Phase 12 is finished by 23 December. Other requirements of version 1 come after it and are left out first. docs/12, "Status", says what is not built |
+| The deadline is the end of December 2026, and this slice is not all of version 1 | Local work is completed first. Public deployment is postponed. Other requirements of version 1 come after it and are left out first. docs/12, "Status", says what is not built |
 | A test passes although the rule is missing | In phases 3, 7 and 8 I break a rule on purpose, and the named check must fail |
 | The database is stored in the wrong place and disappears later | The server does not start with a path that does not begin with `/` (phase 1), and the session in the proofs of phases 11 and 12 shows whether the file survived |
 | SQLite creates a new, empty file when the real one is missing | The health check reads from one of our tables (phase 4) |
